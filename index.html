@@ -16,7 +16,7 @@
 .chapter{position:absolute;z-index:3;top:18%;left:6%;font:700 12px system-ui;letter-spacing:.25em;color:#a15f87}.chapter:after{content:"";display:block;width:75px;height:2px;background:#d77ba7;margin-top:12px}
 .scene-title{position:absolute;z-index:2;left:6%;top:25%;max-width:40%;color:#85496f;text-shadow:0 2px 16px #fff9}.scene-title h1{font-size:clamp(32px,5vw,66px);line-height:1.25;margin:0;letter-spacing:.08em}.scene-title p{font:13px system-ui;letter-spacing:.22em;color:#a16c8b;margin-top:18px}
 .portrait-wrap{position:absolute;z-index:1;right:4%;top:7%;bottom:18%;width:55%;display:flex;align-items:center;justify-content:center;pointer-events:none}
-.portrait-glow{position:absolute;width:70%;height:80%;border-radius:50%;background:#fff7;filter:blur(50px)}
+.portrait-wrap.image-failed:after{content:"桃井爱莉 · MORE MORE JUMP!";position:relative;color:#965b80;font:700 22px system-ui;letter-spacing:.12em;background:#fff9;padding:18px 24px;border-radius:18px}.portrait-glow{position:absolute;width:70%;height:80%;border-radius:50%;background:#fff7;filter:blur(50px)}
 #airi{position:relative;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 22px 24px #70435b30);transition:opacity .25s}
 .dialog{position:absolute;z-index:6;left:4%;right:4%;bottom:22px;min-height:205px;padding:25px 32px 18px;border:1px solid #fff;background:linear-gradient(110deg,#fffdfdf2,#fff8fbe8);border-radius:22px;box-shadow:0 16px 55px #53334e30;backdrop-filter:blur(16px)}
 .name{display:inline-block;margin-top:-46px;margin-bottom:12px;padding:9px 24px;border-radius:8px 18px 8px 18px;background:linear-gradient(110deg,#ed78aa,#bd5790);color:#fff;border:2px solid #fff;font:800 15px system-ui;box-shadow:0 5px 15px #9e527b40}
@@ -30,7 +30,7 @@
 <div class="ambient"></div><div class="sunset"></div><div class="school"></div>
 <div class="brand">AFTER SCHOOL / MOMOIRO PROMISE<span>桃井爱莉 · MORE MORE JUMP!</span></div><button class="menu" id="menu">☰ 菜单</button>
 <div class="chapter">CHAPTER 01　·　SPRING EVENING</div><div class="scene-title"><h1>放学后的<br>粉色约定</h1><p>那天，夕阳比平时温柔一些。</p></div>
-<div class="portrait-wrap"><div class="portrait-glow"></div><img id="airi" src="https://storage.sekai.best/sekai-jp-assets/character/member/res007_no050/card_after_training.png" alt="桃井爱莉官方卡面立绘" onerror="this.onerror=null;this.src='https://storage.sekai.best/sekai-jp-assets/character/member/res007_no050/card_normal.png'"></div>
+<div class="portrait-wrap"><div class="portrait-glow"></div><img id="airi" src="https://static.wikitide.net/projectsekaiwiki/a/ab/Airi_7_trained_art.png" alt="桃井爱莉官方卡面立绘" referrerpolicy="no-referrer" onerror="if(!this.dataset.proxy){this.dataset.proxy='1';this.src='https://wsrv.nl/?url=static.wikitide.net%2Fprojectsekaiwiki%2Fa%2Fab%2FAiri_7_trained_art.png';}else{this.hidden=true;document.querySelector('.portrait-wrap').classList.add('image-failed');}"></div>
 <div id="choices"></div>
 <section class="dialog"><div class="name" id="speaker">桃井爱莉</div><div id="line" aria-live="polite">春末的放学后，校园里飘着淡淡的花香。</div><div class="dialog-foot"><span id="hint">点击继续，读完这段故事</span><div class="actions"><button id="restart">↺ 重来</button><button id="next">继续　›</button></div></div></section>
 <div class="overlay" id="start"><div class="panel"><h2>放学后的粉色约定</h2><p>放学后的校园、商店街的甜品店，<br>还有一位嘴上逞强、其实很在意你的偶像。<br>这一次，你会怎样回应桃井爱莉？</p><button class="primary" id="begin">开始故事　♥</button></div></div>
