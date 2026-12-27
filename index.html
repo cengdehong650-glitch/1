@@ -49,3 +49,4 @@ function start(){affection=0;$("ending").classList.add("hidden");$("menuPanel").
 $("begin").addEventListener("click",start);$("next").addEventListener("click",()=>{const n=story[node];if(n&&n.next)show(n.next)});$("again").addEventListener("click",start);$("restart").addEventListener("click",()=>{if(confirm("确定从头开始吗？"))start()});$("menu").addEventListener("click",()=>$("menuPanel").classList.remove("hidden"));$("menuClose").addEventListener("click",()=>$("menuPanel").classList.add("hidden"));$("menuRestart").addEventListener("click",start);
 document.addEventListener("keydown",e=>{if((e.key===" "||e.key==="Enter")&&$("start").classList.contains("hidden")&&$("ending").classList.contains("hidden")&&$("menuPanel").classList.contains("hidden")&&!$("next").classList.contains("hidden")){e.preventDefault();$("next").click()}});
 </script></body></html>
+<!-- visual novel deployment refresh -->
